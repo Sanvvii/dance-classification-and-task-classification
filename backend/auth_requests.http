@@ -1,0 +1,51 @@
+### ================================
+### SIGN UP (CREATE NEW USER)
+### ================================
+POST http://127.0.0.1:8000/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Sowmika",
+  "email": "sowmikaarikatla@gmail.com",
+  "password": "123456"
+}
+
+###
+
+### ================================
+### SIGN IN (LOGIN EXISTING USER)
+### ================================
+POST http://127.0.0.1:8000/auth/login
+Content-Type: application/json
+
+{
+  "email": "sowmikaarikatla@gmail.com",
+  "password": "123456"
+}
+
+###
+
+### ================================
+### ADD ANOTHER USER
+### ================================
+POST http://127.0.0.1:8000/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "testuser@gmail.com",
+  "password": "password123"
+}
+
+###
+
+### ================================
+### LOGIN TEST USER
+### ================================
+POST http://127.0.0.1:8000/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@gmail.com",
+  "password": "password123"
+}

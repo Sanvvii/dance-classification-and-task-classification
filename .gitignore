@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.out
+*.err
+
+# Local databases
+*.db
+*.db-journal
+
+# ML datasets and local tooling
+ml_training/dataset*/
+ml_training/dataset.zip
+ml_training/raw_8_costume/
+ml_training/data_prep/*.exe
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
